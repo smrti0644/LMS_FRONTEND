@@ -1,0 +1,195 @@
+
+/* ===== ADD SUBJECT FORM STYLES ===== */
+.add-subject-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.add-subject-container h2 {
+  text-align: center;
+  color: #007b83;
+  margin-bottom: 20px;
+}
+
+.subject-form input,
+.subject-form textarea,
+.subject-form select {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 15px;
+  font-size: 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  transition: border 0.3s ease;
+  outline: none;
+}
+
+.subject-form input:focus,
+.subject-form textarea:focus,
+.subject-form select:focus {
+  border-color: #26c6da;
+}
+
+.subject-form button {
+  width: 100%;
+  background-color: #26c6da;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.subject-form button:hover {
+  background-color: #00acc1;
+}
+
+.image-preview {
+  width: 100%;
+  max-height: 250px;
+  object-fit: contain;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.message {
+  margin-top: 20px;
+  padding: 12px;
+  background-color: #e0f7fa;
+  color: #006064;
+  font-weight: bold;
+  border-left: 5px solid #00acc1;
+  border-radius: 6px;
+  text-align: center;
+}
+
+/* ===== ALL SUBJECTS GRID DISPLAY ===== */
+.subject-grid-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9f9f9;
+}
+
+.subject-grid-container h1 {
+  text-align: center;
+  color: #00796b;
+  margin-bottom: 30px;
+}
+
+.subject-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.subject-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s;
+}
+
+.subject-card:hover {
+  transform: translateY(-5px);
+}
+
+.subject-thumbnail {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.subject-card h2 {
+  font-size: 20px;
+  margin: 10px 0 6px;
+  color: #004d40;
+}
+
+.subject-trainer {
+  font-weight: bold;
+  color: #00695c;
+  margin-bottom: 6px;
+}
+
+.subject-description {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.subject-price {
+  font-size: 16px;
+  color: #333;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.subject-category {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 12px;
+}
+
+.subject-buttons {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.edit-button,
+.delete-button {
+  flex: 1;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.edit-button {
+  background-color: #26c6da;
+  color: white;
+}
+
+.edit-button:hover {
+  background-color: #00acc1;
+}
+
+.delete-button {
+  background-color: #ef5350;
+  color: white;
+}
+
+.delete-button:hover {
+  background-color: #d32f2f;
+}
+
+@media (max-width: 600px) {
+  .subject-card {
+    padding: 12px;
+  }
+
+  .subject-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,42 @@
+.user-dashboard {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  padding: 20px;
+}
+
+.user-dashboard-card {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  max-width: 500px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.8s ease;
+}
+
+.user-dashboard-card h2 {
+  color: #0072ff;
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.user-dashboard-card p {
+  color: #333;
+  font-size: 1rem;
+}
+
+/* Optional animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

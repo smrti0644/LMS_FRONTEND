@@ -1,0 +1,84 @@
+/* AddCategory.css */
+
+.category-page {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: "Segoe UI", sans-serif;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.category-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.category-heading {
+    margin-bottom: 10px;
+    color: #00796b;
+}
+
+.category-input {
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 2px solid #26c6da;
+}
+
+.category-button {
+    padding: 12px;
+    background-color: #26c6da;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.cancel-button {
+    background-color: #aaa;
+}
+
+.category-message {
+    padding: 10px;
+    background-color: #e0f2f1;
+    border-left: 4px solid #00796b;
+    border-radius: 6px;
+    color: #00796b;
+}
+
+.category-table-section {
+    margin-top: 20px;
+}
+
+.category-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.category-th,
+.category-td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ccc;
+}
+
+.category-th {
+    background-color: #0097a7;
+    color: #fff;
+}
+
+.category-action-btn {
+    margin: 0 5px;
+    padding: 8px 12px;
+    background-color: #e0f2f1;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}

@@ -1,0 +1,48 @@
+.chapter-grid-container {
+    padding: 20px;
+}
+
+.chapter-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.chapter-card {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 10px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.chapter-video {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.chapter-actions {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.chapter-actions button {
+    padding: 5px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.chapter-actions button:first-child {
+    background-color: #28a745;
+    color: white;
+}
+
+.chapter-actions button:last-child {
+    background-color: #dc3545;
+    color: white;
+}
